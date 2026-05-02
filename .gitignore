@@ -1,0 +1,13 @@
+# Claude local settings (may contain API keys)
+.claude/settings.local.json
+
+# Memory files (personal context)
+memory/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
